@@ -1,0 +1,5 @@
+{
+  "name": "diagram",
+  "version": "0.1.0",
+  "description": "Generate technical diagrams (architecture, flowchart, UML, ER, sequence, agent, etc.) as styled SVG+PNG. Uses Graphviz for layout and hand-authored SVG for visual identity across 7 styles."
+}
